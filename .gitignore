@@ -1,0 +1,39 @@
+﻿# Окружение
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Данные и кэш
+data/
+*.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Логи и временные файлы
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Локальные артефакты eval
+eval_results*.json
+eval_summary*.json
+eval_metrics*.json
+*.json
+
+# Временные бэкапы
+.wip_backup_*/
+tests/*.json

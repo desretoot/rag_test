@@ -1,0 +1,39 @@
+﻿[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "document-qa-agent"
+version = "0.1.0"
+description = "RAG-сервис вопросов и ответов по документам со ссылками на источники"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.109.0",
+    "uvicorn[standard]>=0.27.0",
+    "langchain>=0.1.0",
+    "langchain-openai>=0.0.5",
+    "langchain-community>=0.0.20",
+    "faiss-cpu",
+    "pypdf>=4.0.0",
+    "pdf2image>=1.17.0",
+    "unstructured[pdf]>=0.12.0",
+    "python-multipart>=0.0.6",
+    "pydantic>=2.5.0",
+    "pydantic-settings>=2.1.0",
+    "python-dotenv>=1.0.0",
+    "pytesseract>=0.3.10",
+    "Pillow>=10.0.0",
+    "sentence-transformers>=2.2.2",
+    "torch>=2.0.0",
+    "huggingface-hub>=0.17.0",
+]
+
+[project.optional-dependencies]
+eval = [
+    "rouge-score>=0.1.2",
+    "nltk>=3.8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
